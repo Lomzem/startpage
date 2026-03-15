@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* ============================================
+   THEME VARIABLES — edit these to re-theme
+   ============================================ */
+:root {
+  --fg: #cdcdcd;
+  --bg0: #141415;
+  --bg1: #1c1c24;
+  --bg2: #252530;
+  --bg3: #333738;
+  --bg4: #405065;
+  --red: #d8647e;
+  --orange: #e8b589;
+  --yellow: #f3be7c;
+  --green: #7fa563;
+  --blue: #6e94b2;
+  --purple: #bb9dbd;
+  --grey0: #606079;
+  --grey1: #878787;
+  --grey2: #90a0b5;
+  --grey3: #c3c3d5;
+}
+
+@theme {
+  --color-fg: var(--fg);
+  --color-bg0: var(--bg0);
+  --color-bg1: var(--bg1);
+  --color-bg2: var(--bg2);
+  --color-bg3: var(--bg3);
+  --color-bg4: var(--bg4);
+  --color-red: var(--red);
+  --color-orange: var(--orange);
+  --color-yellow: var(--yellow);
+  --color-green: var(--green);
+  --color-blue: var(--blue);
+  --color-purple: var(--purple);
+  --color-grey0: var(--grey0);
+  --color-grey1: var(--grey1);
+  --color-grey2: var(--grey2);
+  --color-grey3: var(--grey3);
+  --font-mono:
+    ui-monospace, "Cascadia Code", "Fira Code", "JetBrains Mono",
+    "Source Code Pro", Menlo, Consolas, monospace;
+  --font-sans: system-ui, "SF Pro Display", "SF Pro", sans-serif;
+  --animate-fade-in: fade-in 1s ease forwards;
+  --animate-pulse-colon: pulse 2s ease-in-out infinite;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}

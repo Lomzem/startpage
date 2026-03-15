@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Start</title>
+  </head>
+  <body class="m-0 bg-bg0 text-fg font-sans antialiased">
+    <div id="app" class="flex min-h-dvh items-center justify-center overflow-hidden">
+      <div class="flex select-none flex-col items-center gap-5">
+        <p id="greeting" class="m-0 animate-fade-in text-sm font-normal uppercase tracking-[0.2em] text-grey1 opacity-0 [animation-delay:0.2s]"></p>
+        <div class="animate-fade-in opacity-0">
+          <div class="flex items-baseline leading-none">
+            <span id="hours" class="min-w-[2ch] text-center font-mono text-[clamp(5rem,12vw,10rem)] font-light tracking-tight text-fg [font-variant-numeric:tabular-nums]">00</span>
+            <span class="animate-pulse-colon px-[0.05em] font-mono text-[clamp(5rem,12vw,10rem)] font-extralight text-blue">:</span>
+            <span id="minutes" class="min-w-[2ch] text-center font-mono text-[clamp(5rem,12vw,10rem)] font-light tracking-tight text-fg [font-variant-numeric:tabular-nums]">00</span>
+          </div>
+        </div>
+        <div class="h-px w-12 animate-fade-in bg-bg3 opacity-0 [animation-delay:0.4s]"></div>
+        <p id="date" class="m-0 animate-fade-in text-[0.9375rem] font-normal tracking-wide text-grey2 opacity-0 [animation-delay:0.5s]"></p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

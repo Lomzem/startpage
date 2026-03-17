@@ -1,26 +1,5 @@
+@import "./colors.css";
 @import "tailwindcss";
-
-/* ============================================
-   THEME VARIABLES — edit these to re-theme
-   ============================================ */
-:root {
-  --fg: #cdcdcd;
-  --bg0: #141415;
-  --bg1: #1c1c24;
-  --bg2: #252530;
-  --bg3: #333738;
-  --bg4: #405065;
-  --red: #d8647e;
-  --orange: #e8b589;
-  --yellow: #f3be7c;
-  --green: #7fa563;
-  --blue: #6e94b2;
-  --purple: #bb9dbd;
-  --grey0: #606079;
-  --grey1: #878787;
-  --grey2: #90a0b5;
-  --grey3: #c3c3d5;
-}
 
 @theme {
   --color-fg: var(--fg);
